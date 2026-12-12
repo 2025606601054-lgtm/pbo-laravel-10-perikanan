@@ -194,11 +194,12 @@ php artisan test
 | Dashboard | ![Dashboard](docs/screenshots/02-dashboard.png) |
 | Data Kolam | ![Kolam](docs/screenshots/03-kolam.png) |
 | Detail Kolam (baku mutu dari objek domain) | ![Detail Kolam](docs/screenshots/04-detail-kolam.png) |
-| Siklus Budidaya dan estimasi panen | ![Siklus](docs/screenshots/05-siklus.png) |
-| Kualitas Air | ![Kualitas Air](docs/screenshots/06-kualitas-air.png) |
-| Jadwal Pakan | ![Jadwal Pakan](docs/screenshots/07-jadwal-pakan.png) |
-| Distribusi | ![Distribusi](docs/screenshots/08-distribusi.png) |
-| Laporan | ![Laporan](docs/screenshots/09-laporan.png) |
+| Benih Ikan | ![Benih Ikan](docs/screenshots/05-benih-ikan.png) |
+| Siklus Budidaya dan estimasi panen | ![Siklus](docs/screenshots/06-siklus.png) |
+| Kualitas Air | ![Kualitas Air](docs/screenshots/07-kualitas-air.png) |
+| Jadwal Pakan | ![Jadwal Pakan](docs/screenshots/08-jadwal-pakan.png) |
+| Distribusi | ![Distribusi](docs/screenshots/09-distribusi.png) |
+| Laporan | ![Laporan](docs/screenshots/10-laporan.png) |
 
 ## 8. Video Demonstrasi YouTube
 

@@ -114,7 +114,7 @@ app/
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/USERNAME/pbo-laravel-10-perikanan.git
+git clone https://github.com/2025606601054-lgtm/pbo-laravel-10-perikanan.git
 cd pbo-laravel-10-perikanan
 
 # 2. Pasang dependency

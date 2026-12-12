@@ -186,7 +186,6 @@ php artisan test
 
 ## 7. Screenshot Tampilan Aplikasi
 
-> Simpan gambar di folder `docs/screenshots/` pada repository, lalu pastikan nama file sesuai di bawah ini.
 
 | Halaman | Screenshot |
 |---|---|
@@ -203,9 +202,8 @@ php artisan test
 
 ## 8. Video Demonstrasi YouTube
 
-Tautan video: **(tempel link YouTube di sini)**
+Tautan video: https://youtu.be/wojslx5Cy5E?si=fX90TYDE1X_3rWYg
 
-Durasi 15 sampai 20 menit, mencakup perkenalan, latar belakang masalah, demo fitur, penjelasan 14 materi PBO, bedah source code, dan penjelasan riwayat commit.
 
 ## Lisensi
 

@@ -21,8 +21,9 @@ Aplikasi ini membantu pengelola tambak mencatat seluruh alur budidaya, mulai dar
 | | |
 |---|---|
 | Nama | Gustave Dewangga |
-| NPM | *(isi NPM Anda)* |
-| Kelas | *(isi kelas Anda)* |
+| NPM | 2025606601054 |
+| Kelas | B |
+| Semester | 3 |
 | No. Project | 10 |
 
 ## 3. Teknologi yang Digunakan
